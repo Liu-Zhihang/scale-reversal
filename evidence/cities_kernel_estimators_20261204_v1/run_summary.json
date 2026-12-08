@@ -1,0 +1,32 @@
+{
+  "package": "cities_kernel_estimators_20261204_v1",
+  "generated_utc": "2026-12-04T17:59:12.838957+00:00",
+  "config_sha256": "447463d803827c9e680536d619e859798598cabbdebe0e4ac32a96a1c16220e3",
+  "script_sha256": "0dbf300080d91ce27c738e1e2589a43d176a6b81f9b11230a080eb156229c50e",
+  "raw_metrics": {
+    "b1_host_a_endpoints.jsonl.gz": {
+      "sha256": "7fe0b837af9121c70391852ef4c2f56e79b7f3f723adb00ef247fbaa30a50fc3",
+      "size_bytes": 2624963
+    },
+    "b1_host_b_endpoints.jsonl.gz": {
+      "sha256": "ad430bded7ee26a5ee60b8594d3f4644c8245f7bda80f81baf824815fe995d00",
+      "size_bytes": 814504
+    }
+  },
+  "max_record_equal_regression_diff": 0.0,
+  "counts": {
+    "total_folds": 91,
+    "pass_folds": 77,
+    "hold_common_folds": 12,
+    "hold_train_folds": 2,
+    "tie_folds": 0,
+    "total_endpoints": 14814
+  },
+  "output_sha256": {
+    "b1_b02_contrasts.csv": "c95d80f6f4516ad68445e2af269d7b3e6b2bc0c610a645253825241a9e8e22e3",
+    "b1_b11_comparison.csv": "bd89c7e78b5dda3a9ed2b859479f0f1671cece99858ad5d7fe4356d8c44a9fc3",
+    "b1_bandwidth_selection.csv": "b51a98e0f3c43f321dd2aaa3223ce4e960dd70031fe18330ef4c4abdef6af4fc",
+    "b1_strategy_summary.csv": "85f98a86b2e43a85e85d284e73c4f1fe3536c3f1c8a383b47eb124f7342484b5",
+    "b1_weight_diagnostics.csv": "8842df44218d02a5eaa0159c3470d732e151eb74147a72e1293df47b2cb21b22"
+  }
+}

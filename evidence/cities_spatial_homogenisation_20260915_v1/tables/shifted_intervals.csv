@@ -1,0 +1,45 @@
+source_id,city,date,rep,metric,axis,anchor_x,anchor_y,temporal_center_s,fixed_other_dimension,scheduled_pairs,common_pairs,A_supported_pairs,B_supported_pairs,A_forward_intervals,B_forward_intervals,retained_intervals,classification,unique_crossing_shift
+rio,Rio de Janeiro,2022-01-23,0,envelope,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rio,Rio de Janeiro,2022-01-23,0,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rio,Rio de Janeiro,2022-01-23,1,envelope,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rio,Rio de Janeiro,2022-01-23,1,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,envelope,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,envelope,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,envelope,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,kd_tree,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,kd_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,packed_rtree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,0,tb_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,envelope,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,envelope,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,envelope,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,kd_tree,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,kd_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,packed_rtree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+rome_taxi,Rome,2014-02-01,1,tb_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,space,1,1,64800,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,time,1,1,21600,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,time,1,1,43200,10000,3,3,3,3,"[[900, 3600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,envelope,time,1,1,64800,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,space,1,1,64800,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,time,1,1,21600,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[900, 3600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,kd_tree,time,1,1,64800,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,packed_rtree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,0,tb_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,envelope,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,envelope,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,envelope,time,1,1,21600,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,envelope,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,kd_tree,space,1,1,21600,21600,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,kd_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,kd_tree,time,1,1,21600,10000,3,2,2,2,"[[900, 3600]]","[[3600, 21600]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,kd_tree,time,1,1,43200,10000,3,3,3,3,"[[3600, 21600]]","[[21600, 86400]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,packed_rtree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale
+sf_cabspotting,San Francisco,2008-05-18,1,tb_tree,space,1,1,43200,86400,5,5,5,5,"[[2000, 5000]]","[[5000, 10000]]",0,changed_forward_intervals,toward_larger_scale

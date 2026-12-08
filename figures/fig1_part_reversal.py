@@ -18,11 +18,11 @@ PALE_Q = "#F8D5DE"
 
 
 def cost_c(x):
-    return 0.30 + 0.42 * x
+    return 0.10 + 0.90 * (x ** 1.35)
 
 
 def cost_q(x):
-    return 0.10 + 0.95 * x ** 1.5
+    return 0.42 + 0.25 * x
 
 
 def draw(ax):
@@ -34,7 +34,7 @@ def draw(ax):
     ax.plot(x, q, color=S.QUANTUM_DEEP, lw=1.2, solid_capstyle="round", zorder=3)
     cross = x[np.argmin(np.abs(q - c))]
     ax.scatter([cross], [cost_c(cross)], s=14, color="white", edgecolors=S.INK, linewidths=0.7, zorder=5)
-    for xs, low, high, color in [(0.27, cost_q, cost_c, S.QUANTUM_DEEP), (0.88, cost_c, cost_q, S.CLASSICAL)]:
+    for xs, low, high, color in [(0.25, cost_c, cost_q, S.CLASSICAL), (0.88, cost_q, cost_c, S.QUANTUM_DEEP)]:
         ax.plot([xs, xs], [low(xs), high(xs)], color=color, lw=1.6, solid_capstyle="butt", zorder=4)
         ax.scatter([xs], [low(xs)], s=12, color=color, edgecolors="white", linewidths=0.5, zorder=5)
     ax.text(1.03, cost_c(1.0), "C", color=S.CLASSICAL_DEEP, fontsize=7, fontstyle="italic", ha="left",

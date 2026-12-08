@@ -2,9 +2,9 @@
 
 Previews of the figures in *Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries*. The text under each heading is what the figure is for. Panel notes follow the manuscript captions. Counts are the published checks: 13,370 nonempty supported windows, 742 with Q < C, 17,592 adjacent-scale pairs, 1,060 forward reversals and 11 reverse crossings, all under the main prices (L1) and one preparation unless a caption says otherwise.
 
-The repository landing page shows Figures 1, 3, 4 and 7. This page keeps the rest, so a reader can see every preview without scrolling through nine unexplained images on the front page. Supplementary Figure S1, the maps of the ten sources not enlarged in Figure 2, is redrawn by `figures/figS1_cities.py` and is not embedded here.
+The repository landing page shows Figures 1, 3, 4 and 7. This page keeps the rest, so a reader can see every preview without scrolling through ten unexplained images on the front page. Supplementary Figure S1, the maps of the ten sources not enlarged in Figure 2, is redrawn by `figures/figS1_cities.py` and is not embedded here.
 
-Redraw Figures 1–6 and S1–S3 with:
+Redraw Figures 1–6 and S1–S4 with:
 
 ```bash
 SR_FIGURE_DATA=evidence/figure_source SR_EVIDENCE=evidence python figures/make_all.py
@@ -30,7 +30,7 @@ The main result on cost. Panel (a) is the share of nonempty, fully supported win
 
 ## Figure 4. Cheaper windows do not reconstruct urban readings better
 
-Cost and analytical quality do not move together. Panel (a) is the share of enlargements whose reconstruction error got worse, among forward crossings and among comparable enlargements that did not cross, with 95% date-block intervals. Labels give forward pairs and positive dates. Ties are excluded. Panel (b) is the difference in percentage points. Positive values mean crossings worsened more often. Filled markers meet the prespecified rule of at least five points with an interval excluding zero. Open markers carry no information, which does not mean the shares are equivalent. The band is ±5 points. Intervals are descriptive and are not adjusted for multiplicity. Barcelona, Stellenbosch and Portici have no forward crossing. In the manuscript, mobile-monitoring estimates worsened 15.7 percentage points more often after a crossing than after a non-crossing enlargement, and speed reconstruction did not improve.
+Cost and analytical quality do not move together. Panel (a) shows the share of enlargements whose reconstruction error worsened among forward crossings and among comparable enlargements that did not cross (95% equal-source date-block bootstrap intervals). Panel (b) shows the percentage-point difference in worsening rates (positive values mean crossings worsened more often). Panels (c)–(d) compare out-of-sample leave-one-day-out (`Task`, `Ratio`, `CostQ`) window selection against record-equal, micro-cell declustered and spatiotemporal kernel estimators across the 13 task sources.
 
 ![Figure 4. Cheaper windows do not reconstruct urban readings better](figures/figure4_tasks.png)
 
@@ -63,3 +63,9 @@ A check that cost is not only a function of how many records a full day contains
 The two monitoring cities do not tell the same story, so the task result is not one directional rule. Panels (a)–(c) are Jinan: windows per extent among 144 device hold-out targets, the direction of error on forward crossings, and the date-level change in mean absolute error when a 2 km or 5 km background is extended from 1 h to 6 h. Panels (d)–(f) are the same for Dublin at 6 h, with widenings from 0.5 to 2 km and from 2 to 5 km. Rose is worse, teal is better, and diamonds are date means. Jinan keeps its native PM units. Dublin is in µg/m³.
 
 ![Supplementary Figure S3. Jinan and Dublin monitoring contrasts](figures/figureS3_monitoring.png)
+
+## Supplementary Figure S4. Observation regimes, `CostQ` blind spots and urban morphology
+
+Observation intensity and urban morphology explain where scale reversal arises and whom quantum-cost selection omits. Panel (a) plots registered trajectory records against forward-reversal share across all 14 access sources, distinguishing vehicle fleets from app and personal GPS regimes. Panel (b) profiles the built-environment blind spots of `CostQ` selection across sources with target attrition (dropped-to-retained medians for street intersections, functional POIs and distance to arterial roads). Panel (c) contrasts dense urban cores against sparser street environments on the LODO `Ratio - Task` error shift across urban task sources.
+
+![Supplementary Figure S4. Observation regimes, CostQ blind spots and urban morphology](figures/figureS4_urban_morphology.png)

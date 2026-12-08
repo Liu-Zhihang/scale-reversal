@@ -1,0 +1,22 @@
+{
+  "package": "cities_classical_scalar_20261204_v1",
+  "verified_utc": "2026-12-04T18:11:35.686205+00:00",
+  "status": "PASS",
+  "counts": {
+    "sources": 13,
+    "source_days": 91,
+    "endpoints": 14814,
+    "max_agg_mean_abs_diff": 2.842170943040401e-14,
+    "s1_forward_crossings_checked": 1484
+  },
+  "sha256": {
+    "config.json": "74eaff7ef4708de690bac430d1f2890ffd5e3600f52f006ab9576a725db5a57c",
+    "src/analyze_c1.py": "1c7344cdb87b99ef3054b542ccc47294d5cbc92917f5791b64ad0ede9510f48c",
+    "src/verify_c1.py": "ca948e10362a3a3ffb63772b3ad653b6e9354b143b4bdebdd3894293d511e7e3",
+    "tables": {
+      "c1_scalar_endpoints.csv.gz": "b06cedb70daa7441a7305214d2a7212e4125419b05a78d49e74cb1e9dcdbcdb6",
+      "c1_scalar_summary_by_source.csv": "f9c22edd717438b8138c87410c7b5d262ccb0123b38fcdb8091f9a1c2fb173db",
+      "c1_scale_crossing_comparison.csv": "5c2a6afaf8d186dedf078cabad5f904407842192536ae6a29bbdc46652ab91ef"
+    }
+  }
+}

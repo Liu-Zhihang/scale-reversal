@@ -1,0 +1,56 @@
+{
+  "version": "cities_statistical_sensitivity_20261204_v1",
+  "generated_at_utc": "2026-12-04T16:06:21.869304+00:00",
+  "config_sha256": "60ca2480d13b0d71dc843dda32ae6f9f7f371aa30d27eb4bfd320b4a64e1f7b9",
+  "script_sha256": "360f0f8c61361c17166c51299af741ea7823fc10da4b55f2b0fe3e4b8694a1e7",
+  "inputs": {
+    "normalised_pairs": {
+      "path": "evidence/cities_crossing_information_20260924_v1\\tables\\normalised_pairs.csv.gz",
+      "sha256": "7eb2cfd2fbaa3d99eb803542873a5395582756fb175f4944755ddb87e3da15bd",
+      "size_bytes": 628043
+    },
+    "m1_endpoints": {
+      "path": "evidence/cities_context_perturbation_20260921_v1r1\\tables\\endpoints.csv.gz",
+      "sha256": "82425d676cf453df41c30cd285b58d1c594ab01360595e83846f4bc6b796c907",
+      "size_bytes": 5260658
+    },
+    "m1_window_status": {
+      "path": "evidence/cities_context_perturbation_20260921_v1r1\\tables\\window_status.csv.gz",
+      "sha256": "c7479305db09a28d40f9f158cdb2a1cd77a89c4cc73926ef5c11df3fc405104a",
+      "size_bytes": 441057
+    },
+    "growth_exponents": {
+      "path": "evidence/cities_breakeven_geography_20260923_v1\\tables\\growth_exponents.csv",
+      "sha256": "051bf6fea7fe8b5f7dd267b2a901012eedb3ab6dc9a85c0768712384814cd48b",
+      "size_bytes": 1974
+    },
+    "jinan_endpoints": {
+      "path": "evidence/cities_jinan_e1_20260921_v1r1\\tables\\endpoints.csv",
+      "sha256": "ed92b1097483861d9f8de2ac161842f21633a46b9b856da9afdc9b13ebcdd3ae",
+      "size_bytes": 230859
+    },
+    "dublin_endpoints": {
+      "path": "evidence/cities_dublin_e2_20260922_v1\\tables\\endpoints.csv",
+      "sha256": "a0a62136aba08cf6aa7bf2c22192bcc4a619b4af3cd4eb3aa426a1f765cf7346",
+      "size_bytes": 118820
+    },
+    "mon_e3e4_endpoints": {
+      "path": "evidence/cities_monitoring_e3e4_20260923_v1\\aggregation_r1\\tables\\task_endpoints.csv",
+      "sha256": "fc1993336dcf9fe345845add7862a0b3c9f2fe36bb542285c7fd27cc300d0f52",
+      "size_bytes": 309666
+    },
+    "speed_endpoints": {
+      "path": "evidence/cities_speed_reconstruction_stage2_20260923_v1\\tables\\endpoints.csv.gz",
+      "sha256": "49befaa8b4251a34ba9ba5ce150dd08b70589dbc7d0812a0487742f187ed9047",
+      "size_bytes": 620169
+    }
+  },
+  "output_sha256": {
+    "continuous_magnitude_by_source.csv": "26ebbf10472025ca2d893739c1382a6205dff729ff20f9753a944d046199fe40",
+    "disjoint_endpoint_sensitivity.csv": "27dd6bdbe88780ed6802374b95caf9e23baade7fddc5edab99fae7b77dc02d7b",
+    "equal_source_weighting.csv": "a84875e94d25234cbf421f0951074cc460998fef5bc758a0fcceb7597d6856ed",
+    "lodo_influence.csv": "8eba08847cb607a9058a871095802c20631a9fb31988ed2f882f60379e1aad07",
+    "loso_influence.csv": "25266ae96004293b0c5de81261287f3bf3e28d99344aedfc5d16e729d07cd485",
+    "observation_regimes_metadata.csv": "957244bc9b99241de8265af0aa16ab4b83ab9f5073515f3169f5ca92d5332c03"
+  }
+}

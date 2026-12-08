@@ -1,0 +1,35 @@
+{
+  "package": "cities_kernel_estimators_20261204_v1",
+  "verified_utc": "2026-12-04T17:59:13.755403+00:00",
+  "status": "PASS",
+  "max_record_equal_regression_diff": 0.0,
+  "checks": {
+    "privacy_and_completeness": {
+      "sources": 13,
+      "source_days": 91,
+      "endpoints": 14814
+    },
+    "neff_bounds": {
+      "min_neff_minus_1": 0.0,
+      "max_neff_minus_k": 0.0
+    },
+    "added_weight_share_bounds": "PASS_ALL_IN_0_1",
+    "independent_lodo_hstar_verification": {
+      "eligible_folds_checked": 89
+    },
+    "stage1_selection_alignment": "PASS_EXACT_1e-12",
+    "stage1_b0_alignment": "PASS_EXACT_1e-10"
+  },
+  "sha256": {
+    "config.json": "447463d803827c9e680536d619e859798598cabbdebe0e4ac32a96a1c16220e3",
+    "src/analyze_b1.py": "0dbf300080d91ce27c738e1e2589a43d176a6b81f9b11230a080eb156229c50e",
+    "src/verify_b1.py": "a4c59ac4cfdd5e8db9fb7b705982bb12d4dfdffa7ca610b3dd90341265611c4a",
+    "tables": {
+      "b1_b02_contrasts.csv": "c95d80f6f4516ad68445e2af269d7b3e6b2bc0c610a645253825241a9e8e22e3",
+      "b1_b11_comparison.csv": "bd89c7e78b5dda3a9ed2b859479f0f1671cece99858ad5d7fe4356d8c44a9fc3",
+      "b1_bandwidth_selection.csv": "b51a98e0f3c43f321dd2aaa3223ce4e960dd70031fe18330ef4c4abdef6af4fc",
+      "b1_strategy_summary.csv": "85f98a86b2e43a85e85d284e73c4f1fe3536c3f1c8a383b47eb124f7342484b5",
+      "b1_weight_diagnostics.csv": "8842df44218d02a5eaa0159c3470d732e151eb74147a72e1293df47b2cb21b22"
+    }
+  }
+}

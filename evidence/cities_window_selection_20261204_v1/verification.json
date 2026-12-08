@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "a0_max_fold_diff": 2.6645352591003757e-15,
+  "independent_endpoint_max_diff": 0.0,
+  "pass_folds_77": 77,
+  "all_eligible_intersection_tr_folds": 81,
+  "all_eligible_intersection_tc_folds": 81,
+  "true_lodo_reselection_rows": 91
+}

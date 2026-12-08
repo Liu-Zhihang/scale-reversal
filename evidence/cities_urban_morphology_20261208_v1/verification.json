@@ -1,0 +1,32 @@
+{
+  "package": "cities_urban_morphology_20261208_v1",
+  "status": "PASS",
+  "verified_utc": "2026-12-08T06:35:40.375381+00:00",
+  "checks": [
+    {
+      "check": "15_city_osm_caches_sha256_and_nonempty",
+      "status": "PASS"
+    },
+    {
+      "check": "1902_targets_zero_privacy_leak_and_exact_bijection",
+      "status": "PASS",
+      "targets": 1902
+    },
+    {
+      "check": "anchor_denominators_match_table1_exactly",
+      "status": "PASS"
+    },
+    {
+      "check": "all_6_derived_tables_present_and_hashed",
+      "status": "PASS"
+    }
+  ],
+  "table_sha256": {
+    "tables/regime_reversal_correlations.csv": "93fff25279ff54832d73d583fb5bcf9dfa8114afba7962c76a9cc0f6bf922fa0",
+    "tables/regime_group_comparison.csv": "e0aaac1a8fc1d6d62c6d3028e1471544f77e4a786e103fd28f05f6dd4ca8ab6a",
+    "tables/anchor_osm_morphology.csv": "275e671d242c0c3ed26dfd290c51391bc09c6fcafc0a4414fa6bdb26f26f0bdd",
+    "tables/anchor_morphology_summary.csv": "1062b79e4514793b42e3f17f549b100f7cc548547ef440856b8bc9779bffa7a3",
+    "tables/target_costq_osm_blindspots.csv": "e46c2010c4937ce8c99a412f92c9bba9ab6ccf1799ee35659a906222f310e093",
+    "tables/target_ratio_morphology_coupling.csv": "2359d3bfa78ecd01c8d3403c816a93f1181c54582f4bebeb1037e7adc4535ea7"
+  }
+}

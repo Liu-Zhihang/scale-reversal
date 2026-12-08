@@ -1,0 +1,7 @@
+morphology_metric,metric_label,nonempty_anchors_n,q_lt_c_anchors_n,no_q_lt_c_anchors_n,pooled_median_q_lt_c_anchors,pooled_median_other_nonempty_anchors,within_source_rank_diff_q_vs_noq,within_source_perm_p_q_vs_noq,within_source_spearman_fav_share,within_source_perm_p_fav_share,within_source_spearman_fwd_share,within_source_perm_p_fwd_share
+road_km_km2_2000m,"Road network density (km/km2, 2 km)",101,45,56,10.899,9.804,0.1389,0.12779,0.275,0.0172,0.1538,0.19848
+arterial_km_km2_2000m,"Arterial road density (km/km2, 2 km)",101,45,56,3.636,2.165,0.1252,0.15398,0.1264,0.27617,0.0434,0.70983
+arterial_share_2000m,Arterial hierarchy share (2 km),101,45,56,0.337,0.203,0.1588,0.06299,-0.0657,0.58254,-0.014,0.90181
+intersections_km2_2000m,"Street intersection density (/km2, 2 km)",101,45,56,44.25,38.0,0.1775,0.0472,0.3258,0.0052,0.2261,0.05229
+poi_km2_2000m,"Functional-centre POI density (/km2, 2 km)",101,45,56,63.5,35.875,0.2518,0.0045,0.3957,0.0007,0.3461,0.0038
+transit_km2_2000m,"Public-transit node density (/km2, 2 km)",101,45,56,21.75,14.25,0.2317,0.0087,0.4365,0.0001,0.3442,0.004

@@ -1,0 +1,38 @@
+{
+  "version": "cities_weighted_estimators_20261204_v1",
+  "generated_at_utc": "2026-12-04T16:07:11.422658+00:00",
+  "config_sha256": "464db2f6d45c231f054bc27e6fac60a20c38bcc2f2f9262c79f48255ca5ec1d9",
+  "script_sha256": "b2c0edf199b1f47ddc13451ffae9f119dde47c73226df67e727fa7b29355f334",
+  "inputs": {
+    "b02_endpoints": {
+      "path": "evidence/cities_observation_weights_20260922_v1r1\\tables\\endpoints.csv",
+      "sha256": "878f0fb4eae00c30c4dd684c07a69528b8f0cb155baecca1213ca7e5fbef6b6a",
+      "size_bytes": 525369
+    },
+    "b02_pairs": {
+      "path": "evidence/cities_observation_weights_20260922_v1r1\\tables\\pairs.csv",
+      "sha256": "8aa1855a5ce52585b66b3e220a720f4c27f1fbd15deefdad4b95c60b73159e7c",
+      "size_bytes": 495897
+    },
+    "b02_grid": {
+      "path": "evidence/cities_observation_weights_20260922_v1r1\\tables\\grid.csv",
+      "sha256": "d262310df2a5d8dc27610b12dc20dc95819c63d8fb585f428f0e237eeec58aad",
+      "size_bytes": 1618
+    },
+    "b02_daily_grid": {
+      "path": "evidence/cities_observation_weights_20260922_v1r1\\tables\\daily_grid.csv",
+      "sha256": "709ce2122c91ecada6c55ddad4fafabba5e96a0c56c4a2d68976811337cc5222",
+      "size_bytes": 10620
+    },
+    "b11_normalised_pairs": {
+      "path": "evidence/cities_crossing_information_20260924_v1\\tables\\normalised_pairs.csv.gz",
+      "sha256": "7eb2cfd2fbaa3d99eb803542873a5395582756fb175f4944755ddb87e3da15bd",
+      "size_bytes": 628043
+    }
+  },
+  "output_sha256": {
+    "b02_contrasts.csv": "6f43ae7126954f25ef2d5f10b94e3417710fd089e452d1e075c953b6b24cd028",
+    "b02_b11_comparison.csv": "806c510b5d1020939eb24ab813eadb472fdcfe365f7ff396fea51273a95e7fa1",
+    "b02_all_scales_grid.csv": "d262310df2a5d8dc27610b12dc20dc95819c63d8fb585f428f0e237eeec58aad"
+  }
+}

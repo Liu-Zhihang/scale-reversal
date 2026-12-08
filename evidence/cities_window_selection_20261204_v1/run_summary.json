@@ -1,0 +1,64 @@
+{
+  "version": "cities_window_selection_20261204_v1",
+  "generated_at_utc": "2026-12-04T16:07:09.797225+00:00",
+  "config_sha256": "71559b3b09273ffef3088cc4b9c3d5062ae37ffd6e11a050d9ad57f68eb527bd",
+  "script_sha256": "3804273bc0f0afe958e33502ac8f1d78802c4be77e3594e3a864e41f6e5b6921",
+  "input_receipt": {
+    "inputs": {
+      "evidence/cities_jinan_e1_20260921_v1r1\\tables\\endpoints.csv": {
+        "sha256": "ed92b1097483861d9f8de2ac161842f21633a46b9b856da9afdc9b13ebcdd3ae",
+        "size_bytes": 230859
+      },
+      "evidence/cities_dublin_e2_20260922_v1\\tables\\endpoints.csv": {
+        "sha256": "a0a62136aba08cf6aa7bf2c22192bcc4a619b4af3cd4eb3aa426a1f765cf7346",
+        "size_bytes": 118820
+      },
+      "evidence/cities_monitoring_e3e4_20260923_v1\\aggregation_r1\\tables\\task_endpoints.csv": {
+        "sha256": "fc1993336dcf9fe345845add7862a0b3c9f2fe36bb542285c7fd27cc300d0f52",
+        "size_bytes": 309666
+      },
+      "evidence/cities_speed_reconstruction_stage2_20260923_v1\\tables\\endpoints.csv.gz": {
+        "sha256": "49befaa8b4251a34ba9ba5ce150dd08b70589dbc7d0812a0487742f187ed9047",
+        "size_bytes": 620169
+      }
+    },
+    "rows_by_source": {
+      "jinan_monitoring": 1296,
+      "dublin_monitoring": 576,
+      "monitoring_zurich": 756,
+      "monitoring_portici": 324,
+      "speed_barcelona": 1296,
+      "speed_brighton_shl": 576,
+      "speed_montreal": 1017,
+      "speed_rio": 1728,
+      "speed_rome_taxi": 1728,
+      "speed_sf_cabspotting": 1728,
+      "speed_stellenbosch": 864,
+      "speed_tdrive": 1197,
+      "speed_jinan": 1728
+    },
+    "rows_by_family": {
+      "monitoring": 2952,
+      "observed_displacement_speed": 11862
+    }
+  },
+  "counts": {
+    "total_folds": 91,
+    "pass_folds": 77,
+    "hold_common_support": 12,
+    "hold_train_support": 2,
+    "all_eligible_tr_intersection_folds": 81,
+    "all_eligible_tc_intersection_folds": 81,
+    "sources": 13
+  },
+  "output_sha256": {
+    "eligibility.csv": "fa18729be2281a5cf0787881f8d76c3d500456e5ebdb92515587eea770032c87",
+    "folds.csv": "4dd3f87d1f41f4a78d4890b45cb2f154bedd19ba3629f652a11309d0107bac6e",
+    "leave_one_day_fixed_summary.csv": "ccefbe32f5eb5a697daf5c1d7e7bd451250c1a6320bdb05e3f936bf16f5d9aa4",
+    "leave_one_day_reselection.csv": "685aca00ad4c8fd44aac4f0f4c569523588217d8bf1781914b60c0d16499cf11",
+    "pairwise_intersection_all_eligible.csv": "553d31386d35b71ec4c3ac8bb53e8095bf954401451b6aef417c9174e15442a1",
+    "pairwise_intersection_all_eligible_folds.csv": "007c41856ccebc90f2da223add81c7c736c34b28f5f077005bcff802da3cd4ba",
+    "pairwise_intersection_summary.csv": "77c4aba61209c44659931a3ba20ee686d142f04f1acce92f7e49417da4010de1",
+    "source_summary.csv": "ec23bbf3bed889b640a00aa003a4793ee1be9179fdab08f75eeee9da775a21d4"
+  }
+}

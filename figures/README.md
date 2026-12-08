@@ -1,13 +1,13 @@
 # Figures
 
 Scripts that draw every figure of the manuscript: Figures 1-6, Supplementary
-Figures S1-S3 and the twelve Figure 1 parts. They also build the figure
+Figures S1-S4 and the twelve Figure 1 parts. They also build the figure
 source tables from the sealed evidence archive. The figure layer depends only
 on standard scientific Python packages, not on `qrq` or `scale_reversal`.
 
 Explained previews are in [docs/figures.md](../docs/figures.md). The
 repository landing page shows Figures 1, 3, 4 and 7 with short explanations.
-Figures 2, 5, 6, S2 and S3 are documented only on that page. Figure 7 is the
+Figures 2, 5, 6, S2, S3 and S4 are documented only on that page. Figure 7 is the
 checklist flowchart; it is not produced by these scripts.
 
 Figure source tables are in `evidence/figure_source`. The Rome taxi traces
@@ -31,7 +31,7 @@ python figures/fig3_reversal.py                # any script also runs on its own
 
 `make_all.py` runs every script in its own Python process, in dependency
 order: source tables (with `--build-tables`), the Figure 1 parts,
-`fig1_assemble.py`, then Figures 2-6 and S1-S3. It stops at the first failure.
+`fig1_assemble.py`, then Figures 2-6 and S1-S4. It stops at the first failure.
 A full render takes about two minutes once the basemap tiles are cached.
 
 ## Environment variables
@@ -78,6 +78,7 @@ and library versions. The optional audit helpers need PyMuPDF.
 | `figS1_cities.py` | `figureS1_cities.png` |
 | `figS2_same_answer.py` | `figureS2_same_answer.png` |
 | `figS3_monitoring.py` | `figureS3_monitoring.png` |
+| `figS4_urban_morphology.py` | `figureS4_urban_morphology.png` |
 
 Script names keep their earlier numbering. The output names follow the
 current figure order, in which the task comparison is Figure 4, prices

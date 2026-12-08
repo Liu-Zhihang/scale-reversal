@@ -1,0 +1,7 @@
+family,weighting,comparable_sources_in_point,source_names,forward_worse_rate,control_worse_rate,delta,delta_ci_low,delta_ci_high,valid_bootstrap_draws,missing_draws_by_source
+speed,forward_count_weighted,7,brighton_shl;jinan;montreal;rio;rome_taxi;sf_cabspotting;tdrive,0.5636070853462157,0.563508288802984,9.879654323174947e-05,-0.0441600769112122,0.045455110183843475,5000,none
+speed,equal_source_available_source_bootstrap,7,brighton_shl;jinan;montreal;rio;rome_taxi;sf_cabspotting;tdrive,0.5781941497371713,0.5443803279082984,0.033813821828872936,-0.01956952197961182,0.08648093339380175,5000,brighton_shl:1715;jinan:0;montreal:1765;rio:0;rome_taxi:0;sf_cabspotting:0;tdrive:449
+speed,equal_source_fixed_set_bootstrap,7,brighton_shl;jinan;montreal;rio;rome_taxi;sf_cabspotting;tdrive,0.5781941497371713,0.5443803279082984,0.033813821828872936,0.0013756487946603613,0.06413070934606124,1939,brighton_shl:1715;jinan:0;montreal:1765;rio:0;rome_taxi:0;sf_cabspotting:0;tdrive:449
+monitoring,forward_count_weighted,3,dublin;jinan;zurich,0.5537190082644629,0.3965008857250237,0.15721812253943918,0.013084450322009163,0.2828681980286238,5000,none
+monitoring,equal_source_available_source_bootstrap,3,dublin;jinan;zurich,0.5399601006158383,0.41240794258722224,0.12755215802861608,-0.005244674720455644,0.2578309051181256,5000,dublin:0;jinan:84;zurich:7
+monitoring,equal_source_fixed_set_bootstrap,3,dublin;jinan;zurich,0.5399601006158383,0.41240794258722224,0.12755215802861608,-0.0037762971053792727,0.25793294019139446,4909,dublin:0;jinan:84;zurich:7

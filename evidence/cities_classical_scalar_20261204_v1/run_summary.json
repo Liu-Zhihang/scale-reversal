@@ -1,0 +1,26 @@
+{
+  "package": "cities_classical_scalar_20261204_v1",
+  "generated_utc": "2026-12-04T18:11:15.290309+00:00",
+  "config_sha256": "74eaff7ef4708de690bac430d1f2890ffd5e3600f52f006ab9576a725db5a57c",
+  "script_sha256": "1c7344cdb87b99ef3054b542ccc47294d5cbc92917f5791b64ad0ede9510f48c",
+  "raw_metrics": {
+    "c1_host_a_endpoints.jsonl.gz": {
+      "sha256": "9eb481c66a3166cd98c73b15e3a7f5f8e7b38cd711d7a86b826f5e94a1728a5e",
+      "size_bytes": 351228
+    },
+    "c1_host_b_endpoints.jsonl.gz": {
+      "sha256": "9fa3d90d7e6ff00044238513b62e8303031912060f2832ad4ebbd0104df605a7",
+      "size_bytes": 115592
+    }
+  },
+  "counts": {
+    "total_endpoints": 14814,
+    "supported_endpoints": 12526,
+    "max_agg_mean_abs_diff": 2.842170943040401e-14
+  },
+  "output_sha256": {
+    "c1_scalar_endpoints.csv.gz": "b06cedb70daa7441a7305214d2a7212e4125419b05a78d49e74cb1e9dcdbcdb6",
+    "c1_scalar_summary_by_source.csv": "f9c22edd717438b8138c87410c7b5d262ccb0123b38fcdb8091f9a1c2fb173db",
+    "c1_scale_crossing_comparison.csv": "5c2a6afaf8d186dedf078cabad5f904407842192536ae6a29bbdc46652ab91ef"
+  }
+}

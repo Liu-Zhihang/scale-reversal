@@ -124,10 +124,10 @@ Install qrq 0.2.0 first, then this package. Every computation below calls
 qrq; this package supplies the study grid, the evidence readers and the
 published-number checks.
 
-1. Install both packages and the test extras:
+1. Install both packages (`qrange==0.2.0` provides the `qrq` Python module) and the test extras:
 
    ```bash
-   pip install qrq==0.2.0
+   pip install qrange==0.2.0
    pip install ".[test]"
    ```
 

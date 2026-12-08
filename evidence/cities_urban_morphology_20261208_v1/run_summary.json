@@ -1,0 +1,43 @@
+{
+  "package": "cities_urban_morphology_20261208_v1",
+  "created_utc": "2026-12-08T06:34:49.783899+00:00",
+  "osm_cities": 15,
+  "part1a_regimes": 14,
+  "part1b_anchors": {
+    "total": 126,
+    "nonempty": 101
+  },
+  "part2_targets": {
+    "targets_matched": 1902,
+    "core_vs_sparse_built_env_tests": {
+      "dist_arterial_m": {
+        "within_source_rank_diff_core_minus_sparse": 0.0224,
+        "perm_p": 0.623038
+      },
+      "road_density_km_km2_1000m": {
+        "within_source_rank_diff_core_minus_sparse": 0.1399,
+        "perm_p": 0.0001
+      },
+      "intersection_density_km2_1000m": {
+        "within_source_rank_diff_core_minus_sparse": 0.1259,
+        "perm_p": 0.0001
+      },
+      "poi_density_km2_1000m": {
+        "within_source_rank_diff_core_minus_sparse": 0.1828,
+        "perm_p": 0.0001
+      }
+    },
+    "neff_over_k_vs_intersections_within_source": {
+      "spearman": 0.0114,
+      "perm_p": 0.654135,
+      "n": 1606,
+      "sources": 12
+    },
+    "neff_over_k_vs_poi_within_source": {
+      "spearman": 0.0192,
+      "perm_p": 0.445855,
+      "n": 1606,
+      "sources": 12
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "package": "cities_urban_regimes_20261205_v1",
+  "verified_utc": "2026-12-05T12:55:16.178046+00:00",
+  "status": "PASS",
+  "checks": [
+    "All upstream sealed input SHA-256 digests verified",
+    "77-fold target totals reconcile 100% with A1 source_summary.csv",
+    "81-fold core + sparse target counts reconcile 100% with A1 pairwise_intersection_all_eligible.csv"
+  ]
+}

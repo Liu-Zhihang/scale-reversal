@@ -1,0 +1,15 @@
+family,source_id,date,status,registered_targets,common_targets,train_common_days,reason
+monitoring,monitoring_portici,2021-05-13,HOLD_COMMON_SUPPORT,6,0,2,Zero targets supported across all candidate scales on held-out test date
+monitoring,monitoring_portici,2021-06-04,HOLD_COMMON_SUPPORT,6,0,2,Zero targets supported across all candidate scales on held-out test date
+monitoring,monitoring_portici,2021-06-30,HOLD_COMMON_SUPPORT,6,0,2,Zero targets supported across all candidate scales on held-out test date
+monitoring,monitoring_portici,2021-11-11,HOLD_TRAIN_SUPPORT,6,6,1,Fewer than 2 training days with all-scale common targets
+monitoring,monitoring_portici,2021-12-22,HOLD_TRAIN_SUPPORT,6,6,1,Fewer than 2 training days with all-scale common targets
+monitoring,monitoring_portici,2022-04-13,HOLD_COMMON_SUPPORT,6,0,2,Zero targets supported across all candidate scales on held-out test date
+monitoring,monitoring_zurich,2012-04-19,HOLD_COMMON_SUPPORT,6,0,4,Zero targets supported across all candidate scales on held-out test date
+monitoring,monitoring_zurich,2012-06-17,HOLD_COMMON_SUPPORT,6,0,4,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_barcelona,2018-11-09,HOLD_COMMON_SUPPORT,24,0,4,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_barcelona,2018-11-11,HOLD_COMMON_SUPPORT,24,0,4,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_brighton_shl,2017-06-30,HOLD_COMMON_SUPPORT,24,0,7,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_jinan,2022-07-22,HOLD_COMMON_SUPPORT,24,0,7,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_montreal,2017-09-19,HOLD_COMMON_SUPPORT,8,0,6,Zero targets supported across all candidate scales on held-out test date
+observed_displacement_speed,speed_montreal,2017-10-17,HOLD_COMMON_SUPPORT,1,0,6,Zero targets supported across all candidate scales on held-out test date

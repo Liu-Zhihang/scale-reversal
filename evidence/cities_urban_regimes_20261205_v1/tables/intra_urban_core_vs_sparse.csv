@@ -1,0 +1,13 @@
+family,source_id,min_scale,core_targets_record,sparse_targets_record,core_task_mae_record,core_ratio_mae_record,core_diff_target_mean_record,core_diff_date_equal_record,sparse_task_mae_record,sparse_ratio_mae_record,sparse_diff_target_mean_record,sparse_diff_date_equal_record,core_targets_kernel,sparse_targets_kernel,core_diff_target_mean_kernel,sparse_diff_target_mean_kernel
+monitoring,dublin_monitoring,500m_21600s,98,52,1.709213,1.728799,0.019587,0.031118,1.913527,2.139338,0.225811,0.117082,98,68,0.0,0.0
+monitoring,jinan_monitoring,500m_900s,77,45,3.021917,3.671418,0.649502,1.823926,4.32903,3.510626,-0.818404,-4.464052,77,57,0.025734,-1.753049
+monitoring,monitoring_zurich,500m_900s,18,49,11657.777348,9634.175768,-2023.60158,-3000.829722,8460.766904,7182.581762,-1278.185142,-1506.170775,18,55,-157.837791,131.294584
+observed_displacement_speed,speed_barcelona,500m_900s,55,23,0.696866,0.692974,-0.003893,-0.009787,0.360371,0.368222,0.007852,0.045147,55,23,-0.00543,0.008072
+observed_displacement_speed,speed_brighton_shl,500m_21600s,71,112,2.395088,2.161486,-0.233602,-0.473878,3.94017,3.522066,-0.418103,-0.585345,71,112,-0.28177,-0.384173
+observed_displacement_speed,speed_jinan,500m_900s,98,50,5.606644,6.173455,0.56681,0.666523,5.816635,5.531864,-0.284771,-0.467164,98,51,-0.075457,-1.84027
+observed_displacement_speed,speed_montreal,500m_900s,63,45,2.619174,3.808395,1.18922,1.101529,3.929168,5.090091,1.160922,1.109513,63,39,0.403914,-0.146118
+observed_displacement_speed,speed_rio,500m_900s,186,1,2.097383,3.315075,1.217693,1.201987,12.888806,8.773591,-4.115215,-4.115215,186,1,0.525486,-2.48472
+observed_displacement_speed,speed_rome_taxi,500m_900s,137,45,4.178393,3.807193,-0.3712,-0.513965,6.614899,7.493911,0.879011,0.370975,137,41,-0.231713,0.122534
+observed_displacement_speed,speed_sf_cabspotting,500m_900s,183,7,2.980486,4.175949,1.195463,1.189289,5.168057,5.839426,0.671369,1.233665,183,9,0.604606,1.154649
+observed_displacement_speed,speed_stellenbosch,500m_900s,18,49,5.62806,5.262874,-0.365186,-0.829422,6.386737,5.777621,-0.609116,-0.486187,18,43,-0.270668,-0.818151
+observed_displacement_speed,speed_tdrive,500m_900s,97,27,3.254169,3.112455,-0.141714,-0.098644,8.296913,6.963205,-1.333708,-0.87627,97,28,-0.229531,-1.212433

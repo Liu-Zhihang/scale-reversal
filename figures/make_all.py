@@ -5,7 +5,7 @@ Dependency order:
    write the source tables from SR_EVIDENCE into SR_FIGURE_DATA;
 2. the twelve Figure 1 parts (ten modules), then fig1_assemble.py, which places
    the same drawings on the 190 mm canvas;
-3. Figures 2-6 and Supplementary Figures S1-S3.
+3. Figures 2-6 and Supplementary Figures S1-S4.
 
 Each script runs in its own Python process, exactly as when run by hand, so no
 plotting state carries over from one figure to the next. The run stops at the
@@ -26,7 +26,7 @@ TABLES = ["build_tables_statistics", "build_tables_geography"]
 PARTS = ["fig1_part_world", "fig1_part_city", "fig1_part_cube", "fig1_part_background", "fig1_part_estimate",
          "fig1_part_windows", "fig1_part_index", "fig1_part_routes", "fig1_part_reversal", "fig1_part_checklist"]
 FIGURES = ["fig1_assemble", "fig2_geography", "fig3_reversal", "fig4_prices", "fig5_boundary", "fig6_tasks",
-           "figS1_cities", "figS2_same_answer", "figS3_monitoring"]
+           "figS1_cities", "figS2_same_answer", "figS3_monitoring", "figS4_urban_morphology"]
 
 
 def resolved_env():

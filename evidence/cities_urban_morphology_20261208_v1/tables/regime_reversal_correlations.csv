@@ -1,0 +1,25 @@
+predictor,predictor_label,outcome,outcome_label,n_sources,spearman_rho,p_value_two_sided
+log10_points,Log10 registered points (N),forward_pairs,Forward-reversal pair count,14,0.859,8.3e-05
+log10_points,Log10 registered points (N),forward_pair_share,Forward-reversal share of adjacent pairs,14,0.418,0.136894
+log10_points,Log10 registered points (N),favourable_windows,Favourable (Q<C) window count,14,0.7885,0.000804
+log10_points,Log10 registered points (N),favourable_window_share,Favourable share of nonempty windows,14,0.5017,0.067601
+log10_points_per_day,Log10 points per registered day,forward_pairs,Forward-reversal pair count,14,0.8745,4.3e-05
+log10_points_per_day,Log10 points per registered day,forward_pair_share,Forward-reversal share of adjacent pairs,14,0.4708,0.08926
+log10_points_per_day,Log10 points per registered day,favourable_windows,Favourable (Q<C) window count,14,0.804,0.000529
+log10_points_per_day,Log10 points per registered day,favourable_window_share,Favourable share of nonempty windows,14,0.5369,0.047766
+nonempty_windows,Nonempty supported windows,forward_pairs,Forward-reversal pair count,14,0.9361,1e-06
+nonempty_windows,Nonempty supported windows,forward_pair_share,Forward-reversal share of adjacent pairs,14,0.5281,0.052265
+nonempty_windows,Nonempty supported windows,favourable_windows,Favourable (Q<C) window count,14,0.9185,4e-06
+nonempty_windows,Nonempty supported windows,favourable_window_share,Favourable share of nonempty windows,14,0.6469,0.01241
+alpha_space,Spatial record-growth exponent (alpha_s),forward_pairs,Forward-reversal pair count,13,0.773,0.001943
+alpha_space,Spatial record-growth exponent (alpha_s),forward_pair_share,Forward-reversal share of adjacent pairs,13,0.2473,0.415405
+alpha_space,Spatial record-growth exponent (alpha_s),favourable_windows,Favourable (Q<C) window count,13,0.707,0.006883
+alpha_space,Spatial record-growth exponent (alpha_s),favourable_window_share,Favourable share of nonempty windows,13,0.3626,0.223316
+alpha_time,Temporal record-growth exponent (alpha_t),forward_pairs,Forward-reversal pair count,13,0.597,0.031235
+alpha_time,Temporal record-growth exponent (alpha_t),forward_pair_share,Forward-reversal share of adjacent pairs,13,0.1319,0.667608
+alpha_time,Temporal record-growth exponent (alpha_t),favourable_windows,Favourable (Q<C) window count,13,0.5585,0.047292
+alpha_time,Temporal record-growth exponent (alpha_t),favourable_window_share,Favourable share of nonempty windows,13,0.2363,0.437084
+nonempty_cells,Occupied 250m grid cells (fleet subset),forward_pairs,Forward-reversal pair count,8,0.9524,0.00026
+nonempty_cells,Occupied 250m grid cells (fleet subset),forward_pair_share,Forward-reversal share of adjacent pairs,8,0.0714,0.866526
+nonempty_cells,Occupied 250m grid cells (fleet subset),favourable_windows,Favourable (Q<C) window count,8,0.9048,0.002008
+nonempty_cells,Occupied 250m grid cells (fleet subset),favourable_window_share,Favourable share of nonempty windows,8,0.381,0.351813

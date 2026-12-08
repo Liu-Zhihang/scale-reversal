@@ -1,0 +1,53 @@
+source_id,city,rep,axis,common_pairs,A_forward,B_forward,retained
+brighton_shl,Brighton,0,space,18,0,0,0
+brighton_shl,Brighton,0,time,16,0,0,0
+brighton_shl,Brighton,1,space,20,0,0,0
+brighton_shl,Brighton,1,time,17,0,0,0
+dublin,Dublin,0,space,8,0,0,0
+dublin,Dublin,0,time,5,0,0,0
+dublin,Dublin,1,space,8,0,0,0
+dublin,Dublin,1,time,5,0,0,0
+geolife,Beijing,0,space,0,0,0,0
+geolife,Beijing,0,time,0,0,0,0
+geolife,Beijing,1,space,0,0,0,0
+geolife,Beijing,1,time,1,0,0,0
+jinan,Jinan,0,space,17,0,0,0
+jinan,Jinan,0,time,18,0,0,0
+jinan,Jinan,1,space,17,0,0,0
+jinan,Jinan,1,time,18,0,0,0
+montreal,Montreal,0,space,31,0,0,0
+montreal,Montreal,0,time,38,0,0,0
+montreal,Montreal,1,space,29,0,0,0
+montreal,Montreal,1,time,36,0,0,0
+nyc_mat,New York City,0,space,0,0,0,0
+nyc_mat,New York City,0,time,2,0,0,0
+nyc_mat,New York City,1,space,0,0,0,0
+nyc_mat,New York City,1,time,2,0,0,0
+paris_mat,Paris,0,space,0,0,0,0
+paris_mat,Paris,0,time,0,0,0,0
+paris_mat,Paris,1,space,0,0,0,0
+paris_mat,Paris,1,time,0,0,0,0
+porto,Porto,0,space,84,0,0,0
+porto,Porto,0,time,100,0,0,0
+porto,Porto,1,space,81,1,0,0
+porto,Porto,1,time,101,1,0,0
+rio,Rio de Janeiro,0,space,87,4,1,1
+rio,Rio de Janeiro,0,time,88,3,1,0
+rio,Rio de Janeiro,1,space,87,4,1,1
+rio,Rio de Janeiro,1,time,88,3,1,0
+rome_taxi,Rome,0,space,227,5,2,0
+rome_taxi,Rome,0,time,206,6,2,1
+rome_taxi,Rome,1,space,217,5,2,0
+rome_taxi,Rome,1,time,196,6,2,1
+sf_cabspotting,San Francisco,0,space,137,7,5,0
+sf_cabspotting,San Francisco,0,time,130,6,5,0
+sf_cabspotting,San Francisco,1,space,140,6,3,0
+sf_cabspotting,San Francisco,1,time,131,6,3,0
+stellenbosch,Stellenbosch,0,space,3,0,0,0
+stellenbosch,Stellenbosch,0,time,2,0,0,0
+stellenbosch,Stellenbosch,1,space,3,0,0,0
+stellenbosch,Stellenbosch,1,time,2,0,0,0
+tdrive,Beijing,0,space,33,0,0,0
+tdrive,Beijing,0,time,28,0,0,0
+tdrive,Beijing,1,space,33,0,0,0
+tdrive,Beijing,1,time,29,0,0,0

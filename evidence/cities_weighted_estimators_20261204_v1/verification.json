@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "b02_contrasts_verified": true,
+  "table_s6b_reproduced": true,
+  "key_readouts_pp": {
+    "jinan_record_delta_pp": [
+      20.7358,
+      -0.0597,
+      45.7407
+    ],
+    "jinan_cell_delta_pp": [
+      19.1233,
+      -1.5664,
+      43.0641
+    ],
+    "dublin_record_delta_pp": [
+      -11.7253,
+      -25.3443,
+      3.4649
+    ],
+    "dublin_cell_delta_pp": [
+      -10.4683,
+      -25.7586,
+      6.4214
+    ],
+    "pooled_2_b02_record_pp": [
+      7.7086,
+      -9.4554,
+      23.5974
+    ],
+    "pooled_2_b02_cell_pp": [
+      7.2477,
+      -9.5683,
+      22.4664
+    ],
+    "pooled_4_with_cell_jinan_dublin_pp": [
+      15.4323,
+      0.3138,
+      27.9127
+    ]
+  }
+}
